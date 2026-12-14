@@ -8,11 +8,8 @@ logic  [2:0] prdata;
 logic  pready;
 logic  pslave_error;
 
-
 //clocking block=direction(sync signal)+setup_hold_time
 //modport block =direction(async signal)
-
-
 
 clocking driver_cb @(posedge pclk);
 default input #1 output #1;
@@ -26,7 +23,7 @@ input pready;
 input pslave_error;
 endclocking
 
-clocking monitor_cb @(posedge pclk);
+  clocking monitor_cb @(posedge pclk);      //clocking block for monitor
 default input #1 output #1;
 input paddr;
 input pwdata;
