@@ -1,3 +1,4 @@
+//apb_sequence_item is a user-defined class that represents one APB transaction.
 class apb_sequence_item extends uvm_sequence_item;
 
   // -------------------------
