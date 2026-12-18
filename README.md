@@ -28,7 +28,6 @@ apb_tb_top
                                    apb_sequencer
                                    apb_driver
                                    apb_monitor         
-          
           apb_interface
           apb_dut
 
