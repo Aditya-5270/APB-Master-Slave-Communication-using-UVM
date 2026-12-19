@@ -33,6 +33,11 @@ apb_tb_top
           apb_dut
 
 
+//monitor added successfully!
+
+
+          
+
 
 
 
