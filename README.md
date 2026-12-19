@@ -1,4 +1,6 @@
+
 <img width="1874" height="2112" alt="uvm_architecture (2)" src="https://github.com/user-attachments/assets/28bbaa70-ecf4-41e0-99da-052767a970c7" />
+<img width="2688" height="1512" alt="project detailde architecture" src="https://github.com/user-attachments/assets/5b81ae35-e9f2-4dcd-8a87-ba55b3ed63c0" />
 # APB-Master-Slave-Communication-using-UVM.
 this is the code of apb master slave communication verification using UVM 
 here we used uvm architecture to develop code
