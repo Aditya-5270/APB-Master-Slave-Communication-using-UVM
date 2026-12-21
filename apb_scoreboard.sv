@@ -87,9 +87,9 @@ scb_port = new("scb_port", this);
 endfunction
 
   static function void final_report();
-    $display("\n==================================================");
+    $display("\n====================================================================");
     $display("                APB SCOREBOARD SUMMARY            ");
-    $display("==================================================");
+    $display("======================================================================");
     $display("TOTAL TX  : %0d", total_tx);
     $display("PASS CNT  : %0d", pass_cnt);
     $display("FAIL CNT  : %0d", fail_cnt);
