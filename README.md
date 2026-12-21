@@ -36,6 +36,7 @@ apb_tb_top
 
 
 //monitor added successfully!
+//scoreboard added successfully
 
 
           
