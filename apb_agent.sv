@@ -22,7 +22,7 @@ endfunction
 
 
 function void connect_phase(uvm_phase phase);
-apb_driver_h.seq_item_port.connect(apb_sequencer_h.seq_item_export);
+  apb_driver_h.seq_item_port.connect(apb_sequencer_h.seq_item_export);//connecting sequencer with the driver
 endfunction : connect_phase
 
 endclass 
