@@ -22,7 +22,7 @@ class apb_env extends uvm_env;
 
   task run_phase(uvm_phase phase);
     super.run_phase(phase);
-    `uvm_info("ENV", "apb_env run_phase (UVM auto-runs components)", UVM_LOW)
+    `uvm_info("ENV", "apb_env run_phase (UVM auto-runs components)", UVM_MEDIUM)
   endtask
 
 endclass
