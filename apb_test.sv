@@ -53,7 +53,7 @@ endclass
 class apb_write_read_test extends apb_base_test;
   `uvm_component_utils(apb_write_read_test)
 
-  function new(string name="apb_write_read_test", uvm_component parent=null);
+  function new(string name="apb_write_read_test", uvm_component parent=null);//for write_read
     super.new(name,parent);
     mode = WR_RD;
   endfunction
@@ -63,7 +63,7 @@ endclass
 class apb_write_only_test extends apb_base_test;
   `uvm_component_utils(apb_write_only_test)
 
-  function new(string name="apb_write_only_test", uvm_component parent=null);
+  function new(string name="apb_write_only_test", uvm_component parent=null);//for write only
     super.new(name,parent);
     mode = WRITE_ONLY;
   endfunction
@@ -73,7 +73,7 @@ endclass
 class apb_read_only_test extends apb_base_test;
   `uvm_component_utils(apb_read_only_test)
 
-  function new(string name="apb_read_only_test", uvm_component parent=null);
+  function new(string name="apb_read_only_test", uvm_component parent=null);//for read only
     super.new(name,parent);
     mode = READ_ONLY;
   endfunction
@@ -83,7 +83,7 @@ endclass
 class apb_mixed_test extends apb_base_test;
   `uvm_component_utils(apb_mixed_test)
 
-  function new(string name="apb_mixed_test", uvm_component parent=null);
+  function new(string name="apb_mixed_test", uvm_component parent=null);//for mixed
     super.new(name,parent);
     mode = MIXED;
   endfunction
