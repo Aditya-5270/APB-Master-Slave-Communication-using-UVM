@@ -35,7 +35,7 @@ module apb_tb_top;
   initial begin
     string test_name;
 
-    uvm_config_db#(virtual apb_interface)::set(uvm_root::get(), "*", "vif", apb_interface_h);
+    uvm_config_db#(virtual apb_interface)::set(uvm_root::get(), "*", "vif", apb_interface_h); //config db set
 
     if ($test$plusargs("WRITE_ONLY"))       test_name = "apb_write_only_test";
     else if ($test$plusargs("READ_ONLY"))   test_name = "apb_read_only_test";
