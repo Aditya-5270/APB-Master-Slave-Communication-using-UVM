@@ -35,12 +35,7 @@ apb_tb_top
           apb_dut
 
 
-//monitor added successfully!
-//scoreboard added successfully
-//agent added successfully
-//env added successfully
-//test added successfully
-//tb_top added successfully
+
 
 
 
