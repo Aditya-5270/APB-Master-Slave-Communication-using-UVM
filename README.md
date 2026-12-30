@@ -41,6 +41,8 @@ apb_tb_top
 //test added successfully
 //tb_top added successfully
 //top.svh added successfully
+//apb_assert_checker added successfully
+
 
 
 
