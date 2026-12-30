@@ -5,6 +5,7 @@ A complete SystemVerilog/UVM verification environment for an **AMBA APB (Advance
 ---
 ## UVM Architecture
 <img width="1874" height="2112" alt="uvm_architecture (2)" src="https://github.com/user-attachments/assets/28bbaa70-ecf4-41e0-99da-052767a970c7" />
+
 ## Project Architecture
 
 The verification environment follows the standard layered UVM architecture:
