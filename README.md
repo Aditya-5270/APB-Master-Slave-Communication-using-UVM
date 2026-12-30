@@ -3,6 +3,7 @@
 A complete SystemVerilog/UVM verification environment for an **AMBA APB (Advanced Peripheral Bus) Slave** supporting both single-slave and dual-bank (`TWO_SLAVE`) modes. The testbench includes constrained-random stimulus generation, a self-checking scoreboard with a reference memory model, protocol assertions (SVA), and functional coverage.
 
 ---
+## UVM Architecture
 <img width="1874" height="2112" alt="uvm_architecture (2)" src="https://github.com/user-attachments/assets/28bbaa70-ecf4-41e0-99da-052767a970c7" />
 ## Project Architecture
 
