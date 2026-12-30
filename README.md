@@ -77,7 +77,7 @@ Collected in both `apb_monitor.sv` and `apb_cov_collector.sv`:
 * Cross coverage: `cross_rw_addr`, `cross_rw_wait`, `cross_rw_err`
 
 ---
-
+<img width="2688" height="1512" alt="project detailde architecture" src="https://github.com/user-attachments/assets/5b81ae35-e9f2-4dcd-8a87-ba55b3ed63c0" />
 ## How to Run (QuestaSim / ModelSim)
 
 ### 1. Compile
