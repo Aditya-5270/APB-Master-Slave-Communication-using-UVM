@@ -1,6 +1,6 @@
 # APB Master-Slave Verification using UVM
 
-A complete SystemVerilog/UVM verification environment for an **AMBA APB (Advanced Peripheral Bus) Slave** supporting both single-slave and dual-bank (`TWO_SLAVE`) modes. The testbench includes constrained-random stimulus generation, a self-checking scoreboard with a reference memory model, protocol assertions (SVA), and functional coverage.
+A complete SystemVerilog/UVM verification environment for an **AMBA APB (Advanced Peripheral Bus) Slave** supporting both single-slave and dual-bank (`TWO_SLAVE`) modes. The testbench includes constrained-random stimulus generation, a self-checking scoreboard with a reference memory model, protocol assertions (SVA), and functional coverage..
 
 ---
 ## UVM Architecture
